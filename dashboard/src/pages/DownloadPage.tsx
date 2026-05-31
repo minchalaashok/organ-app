@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 
 /** APK download page — update APK_URL after EAS build completes */
-export const APK_URL = import.meta.env.VITE_APK_URL || 'https://expo.dev/accounts/YOUR_ACCOUNT/projects/organ-donation-lifesaving-finder/builds';
+export const APK_URL = import.meta.env.VITE_APK_URL || 'https://expo.dev/accounts/ashok25/projects/organ-donation-lifesaving-finder/builds';
 
 export function DownloadPage() {
   return (
