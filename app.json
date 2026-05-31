@@ -2,7 +2,7 @@
   "expo": {
     "name": "Organ Donation & Lifesaving Finder",
     "slug": "organ-donation-lifesaving-finder",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -30,7 +30,7 @@
         "backgroundColor": "#C62828"
       },
       "package": "com.lifelink.organfinder",
-      "versionCode": 1,
+      "versionCode": 2,
       "softwareKeyboardLayoutMode": "pan",
       "edgeToEdgeEnabled": true,
       "config": {

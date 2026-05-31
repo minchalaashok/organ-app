@@ -93,40 +93,6 @@ export const LoginScreen: React.FC<Props> = ({ navigation }) => {
           onPress={() => navigation.navigate('Signup')}
           variant="outline"
         />
-
-        <View style={styles.demoBox}>
-          <View style={styles.demoHeader}>
-            <MaterialCommunityIcons name="school" size={22} color={colors.secondary} />
-            <Text style={styles.demoTitle}>College Project Demo</Text>
-          </View>
-          <Text style={styles.demoDesc}>
-            Final year presentation · 50 screens · Android ready
-          </Text>
-          <Button
-            title="View All 50 Screens"
-            onPress={() => navigation.navigate('ScreenCatalog')}
-            variant="secondary"
-            style={styles.demoBtn}
-          />
-          <Button
-            title="Quick Demo Login"
-            onPress={async () => {
-              setEmail('demo@college.edu');
-              setPassword('Demo1234');
-              setLoading(true);
-              try {
-                await signIn('demo@college.edu', 'Demo1234');
-                navigation.replace('Main');
-              } catch {
-                navigation.navigate('ScreenCatalog');
-              } finally {
-                setLoading(false);
-              }
-            }}
-            variant="outline"
-            loading={loading}
-          />
-        </View>
       </ScreenContainer>
     </KeyboardAvoidingView>
   );
@@ -157,16 +123,4 @@ const styles = StyleSheet.create({
     gap: spacing.sm,
   },
   errorBannerText: { ...typography.bodySmall, color: colors.error, flex: 1 },
-  demoBox: {
-    marginTop: spacing.lg,
-    padding: spacing.md,
-    backgroundColor: `${colors.secondary}10`,
-    borderRadius: 16,
-    borderWidth: 1,
-    borderColor: `${colors.secondary}25`,
-  },
-  demoHeader: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, marginBottom: spacing.xs },
-  demoTitle: { ...typography.body, fontWeight: '700', color: colors.secondary },
-  demoDesc: { ...typography.caption, marginBottom: spacing.md, lineHeight: 18 },
-  demoBtn: { marginBottom: spacing.sm },
 });
