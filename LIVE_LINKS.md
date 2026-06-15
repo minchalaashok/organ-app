@@ -6,10 +6,13 @@
 
 ## APK Download (Android App)
 
-**Build & download page:**
-https://expo.dev/accounts/ashok25/projects/organ-donation-lifesaving-finder/builds
+### Direct APK link (install on Android phone)
+**https://expo.dev/artifacts/eas/juXSq8beBfXW6nXcTMuV2W.apk**
 
-After a successful build, the direct APK link appears on this page as **"Download"**.
+Open this link on your Android phone → download → install (enable "Install from unknown sources" if asked).
+
+**Build management page:**
+https://expo.dev/accounts/ashok25/projects/organ-donation-lifesaving-finder/builds/95cfc088-783e-4d55-9356-5a07d36d3d34
 
 ### Generate / rebuild APK
 ```bash
